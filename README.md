@@ -46,6 +46,7 @@ I enjoy transforming ideas into real-world digital products and continuously imp
 - Mongoose
 - REST APIs
 - Nest.js
+- Redis
 
 ### ⚙️ Tools & Others
 - Git & GitHub
