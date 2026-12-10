@@ -68,7 +68,7 @@ I enjoy transforming ideas into real-world digital products and continuously imp
 ### 🍽 Bitewave – Food Ordering Platform
 Full-stack food ordering web application with authentication, cart system, and payment integration.
 
-**Tech Used:** React, Node.js, MongoDB, Stripe, Tailwind CSS, Framer Motion
+**Tech Used:** React, Node.js, MongoDB, Stripe, Tailwind CSS, Framer Motion, React Hook Form
 
 ---
 
@@ -82,7 +82,7 @@ Modern responsive website with optimized frontend performance.
 ### 🛒 E-commerce Platform
 Complete e-commerce solution with admin panel and secure payment integration.
 
-**Tech Used:** MERN Stack
+**Tech Used:** Mongodb, Nextjs, Tailwind CSS, Framer motion, Shadcn UI
 
 ---
 
